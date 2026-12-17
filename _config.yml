@@ -13,7 +13,7 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: Ching Tin Lam
+title: Lam Ching Tin (Bill)
 email:
 description: >- # this means to ignore newlines until "baseurl:"
   Write an awesome description for your new site here. You can edit this
@@ -58,7 +58,7 @@ plugins:
   - jekyll-include-cache
 
 author:
-  name   : "Ching Tin Lam"
+  name   : "Lam Ching Tin (Bill)"
   avatar : "/assets/images/Passport Photo_Lam Ching Tin.jpg"
   bio    : "BBA(Law)&LLB"
   location: "Hong Kong"
