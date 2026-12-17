@@ -5,8 +5,6 @@ permalink: /experience/
 author_profile: true
 ---
 
-## Experience
-
 ### Department of Justice, Hong Kong
 **Intern | Constitutional and Policy Affairs Division**  
 *July 2026*
@@ -31,6 +29,7 @@ author_profile: true
 
 - Advised a Hong Kong non-profit organisation on the incorporation process of a company limited by guarantee & the application flow for s88 tax exemption status, and drafted the required documents such as articles of association
 - Drafted a data privacy policy for the collection of court and judgment data by a Hong Kong philanthropic foundation involving cases of illegal wildlife trafficking
+
 ---
 
 ### Mandatory Provident Fund Schemes Authority (MPFA)
