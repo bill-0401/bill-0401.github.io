@@ -24,3 +24,15 @@ What are the potential characteristics of a passenger which may have an impact o
 - **Findings:** A passenger being a female or well-off had the highest survival rate, followed by family passengers, and the working class males.
 - [Live Report](https://bill-0401.github.io/Machine-Learning-on-Titanic-Survival/)
 - [Code on Github](https://github.com/bill-0401/Machine-Learning-on-Titanic-Survival)
+
+---
+
+## Accruals Anomaly
+**R | Deciles | OLS**
+
+Whether accruals anomaly does exist and what should be the trading decisions accordingly.
+
+- **Findings:** Accruals anomaly existed for the period 1990-2005, but was traded away for the period 2011-2020. Existence of accruals anomaly suggests that in trading, we should buy those with low accruals instead of those with high accruals.
+- [Live Report](https://bill-0401.github.io/Accruals-Anomaly/)
+- [Code on Github](https://github.com/bill-0401/Accruals-Anomaly)
+
