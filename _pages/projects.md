@@ -5,6 +5,17 @@ permalink: /projects/
 author_profile: true
 ---
 
+## Audit Committees and Financial Reporting Quality
+**R | OLS | Logit | Correlation Matrix**
+
+What is the relationship between different audit committee characteristics and the restatement likelihood. Also, what is the association of the frequency of restatement and audit committee quality, with the stock price changes following restatements.
+
+- **Findings:** Audit committee busyness and longer tenure both significantly increase the likelihood of financial restatements but not audit committee independence. Moreover, there is no particular pattern between the frequency of restatements and the price changes following restatements, and between audit committee quality and the price changes.
+- [Live Report](https://bill-0401.github.io/Audit-Committees-and-Financial-Reporting-Quality/)
+- [Code on Github](https://github.com/bill-0401/Audit-Committees-and-Financial-Reporting-Quality)
+
+---
+
 ## Machine Learning on Titanic Survival
 **R | OLS | Logit | Random Forest | Unsupervised Model**
 
@@ -13,4 +24,3 @@ What are the potential characteristics of a passenger which may have an impact o
 - **Findings:** A passenger being a female or well-off had the highest survival rate, followed by family passengers, and the working class males.
 - [Live Report](https://bill-0401.github.io/Machine-Learning-on-Titanic-Survival/)
 - [Code on Github](https://github.com/bill-0401/Machine-Learning-on-Titanic-Survival)
-
