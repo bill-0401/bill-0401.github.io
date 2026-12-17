@@ -10,7 +10,11 @@ author_profile: true
 
 What are the potential characteristics of a passenger which may have an impact on his/her survival, and how the survival rate is accordingly affected.
 - **Findings:** A passenger being a female or well-off had the highest survival rate, followed by family passengers, and the working class males.
-- [Live Report] <https://bill-0401.github.io/Machine-Learning-on-Titanic-Survival/>
-- [Code on Github] <https://github.com/bill-0401/Machine-Learning-on-Titanic-Survival>
+
+links:
+    - label: "Live Report"
+      url: "https://bill-0401.github.io/Machine-Learning-on-Titanic-Survival/"
+    - label: "Code on Github"
+      url: "https://github.com/bill-0401/Machine-Learning-on-Titanic Survival"
 
 
